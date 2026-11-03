@@ -14,14 +14,12 @@
             voting: false
         - ironic-grenade:
             voting: false
-        - grenade-skip-level-always
     gate:
       jobs:
         - grenade
         - grenade-multinode
         # - grenade-heat-multinode
         # - octavia-grenade
-        - grenade-skip-level-always
     experimental:
       jobs:
         - grenade-forward
